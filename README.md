@@ -4,11 +4,13 @@ Meus exercícios e desafios do curso de Python do [Curso em Vídeo](https://www.
 
 ## Progresso
 
+**90 de 115 desafios resolvidos (78%)**
+
 | Mundo | Aulas | Desafios | Situação |
 |---|---|---|---|
 | Mundo 1 – Fundamentos | 04 a 11 | 001 a 035 | ✅ Concluído |
 | Mundo 2 – Estruturas de controle | 12 a 15 | 036 a 071 | ✅ Concluído |
-| Mundo 3 – Estruturas compostas | 16 em diante | 072 em diante | 🚧 Em andamento |
+| Mundo 3 – Estruturas compostas | 16 em diante | 072 em diante (feito até o 090) | 🚧 Em andamento |
 
 ## Organização
 
@@ -29,6 +31,7 @@ Cada pasta corresponde a uma aula:
 | Aula 15 | Interrompendo repetições `while` |
 | Aula 16 | Tuplas |
 | Aula 17 | Listas (partes 1 e 2) |
+| Aula 19 | Dicionários |
 
 Dentro das pastas:
 
